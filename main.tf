@@ -37,7 +37,7 @@ resource "aws_db_instance" "postgres" {
   allocated_storage = 20
 
   db_name  = "appdb"
-  username = "dbadmin"
+  username = "postgres"
   password = var.db_password
 
   # No "port" here on purpose: by default Floci serves RDS on 7001-7099,
